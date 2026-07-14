@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alaska Airlines | PTFS</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="alaska-header">
+    <div class="left">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Alaska_Airlines_logo.svg/3840px-Alaska_Airlines_logo.svg.png" alt="Alaska Logo" class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Oneworld_logo.svg/960px-Oneworld_logo.svg.png?_=20250225170700" alt="oneworld" class="oneworld">
+    </div>
+
+    <div class="right">
+      <button class="icon-btn">
+        <img src="https://www.iconpacks.net/icons/1/free-bell-icon-860-thumb.png" alt="Notifications">
+      </button>
+
+      <button class="icon-btn">
+        <img src="https://img.icons8.com/ios11/512/search.png" alt="Search">
+      </button>
+
+      <button class="icon-btn">
+        <img src="https://marketplace.canva.com/aYPwY/MAFCV_aYPwY/1/tl/canva-monoline-globe-icon-MAFCV_aYPwY.png" alt="Language">
+      </button>
+
+      <button class="icon-btn account">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png" alt="Account">
+        <img src="https://uxwing.com/wp-content/themes/uxwing/download/arrow-direction/chevron-down-icon.svg" alt="">
+      </button>
+
+      <button class="menu-btn">
+        <img src="https://uxwing.com/wp-content/themes/uxwing/download/web-app-development/hamburger-menu-icon.svg" alt="Menu Icon">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <!-- TOP RIGHT NAV: Check in / Trips / Flight status -->
+  <nav class="top-nav">
+    <a href="#" class="top-nav-link">Check in</a>
+    <a href="#" class="top-nav-link">Trips</a>
+    <a href="#" class="top-nav-link">Flight status</a>
+  </nav>
+
+  <!-- ================= MAIN CONTENT WRAPPER ================= -->
+  <div class="main-wrapper">
+
+    <!-- ================= LEFT SIDE (AVAILABLE FLIGHTS) ================= -->
+    <section class="available-flights">
+
+      <h2>Available Flights</h2>
+
+      <!-- This box will show flights from admin panel -->
+      <div class="flight-list-box">
+        <p class="loading-text">Loading available flights...</p>
+      </div>
+
+    </section>
+
+    <!-- ================= RIGHT SIDE (PROMO BANNER) ================= -->
+    <section class="promo-banner">
+      <img src="https://media.discordapp.net/attachments/1492234350014763078/1506820478034120906/BestOfferOfTheYear.png?ex=6a50e9ad&is=6a4f982d&hm=818cb21401c2771260931e672ca665eac7633b78d4fe9460c77a11998b599109&=&format=webp&quality=lossless&width=1726&height=730" alt="Promo Image" class="promo-img">
+
+      <div class="promo-text">
+        <h3>Travel more with 70,000 bonus points</h3>
+        <p>+ $99 Companion Fare Offer</p>
+      </div>
+
+      <img src="https://i.imgur.com/7mQeYgM.png" alt="Rewards Card" class="promo-card">
+    </section>
+
+  </div>
+
+  <!-- ================= COOKIE POPUP ================= -->
+  <div class="cookie-banner" id="cookieBanner">
+    <p>
+      We use cookies to personalize content and ads, provide social share features,
+      and analyze our traffic. To deliver personalized ads, we share information
+      about your use of our site with our advertising and analytics partners.
+      <a href="#">Privacy Policy</a>
+    </p>
+
+    <button id="dismissCookie">Dismiss</button>
+  </div>
+
+  <!-- ================= JS CONNECTION ================= -->
+  <script src="index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+/* ===== PAGE BACKGROUND ===== */
+body {
+  margin: 0;
+  background: #002147; /* Alaska dark blue */
+  font-family: sans-serif;
+}
+
+/* ===== HEADER WRAPPER ===== */
+.alaska-header {
+  background: #d7e9f7; /* untouched */
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== LEFT SIDE (LOGOS) ===== */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  height: 34px;
+}
+
+.oneworld {
+  height: 22px;
+}
+
+/* ===== RIGHT SIDE ===== */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ===== ICON BUTTONS ===== */
+.icon-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.icon-btn img {
+  height: 22px;
+}
+
+/* ===== ACCOUNT BUTTON ===== */
+.account {
+  width: 90px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.account img:first-child {
+  height: 24px;
+}
+
+.account img:last-child {
+  height: 14px;
+}
+
+/* ===== MENU BUTTON ===== */
+.menu-btn {
+  width: 160px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #003366;
+  font-weight: 600;
+}
+
+.menu-btn img {
+  height: 20px;
+}
+
+/* ===== TOP NAV BAR (RIGHT SIDE) ===== */
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  padding: 12px 20px;
+  background: #002147;
+}
+
+.top-nav-link {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  opacity: 0.95;
+}
+
+.top-nav-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* ===== COOKIE BANNER ===== */
+.cookie-banner {
+  position: fixed;
+  bottom: -250px;
+  left: 0;
+  width: 100%;
+  background: #003366;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  transition: bottom 0.5s ease;
+  z-index: 9999;
+}
+
+.cookie-banner p {
+  margin: 0;
+  max-width: 80%;
+  line-height: 1.4;
+}
+
+.cookie-banner a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.cookie-banner button {
+  background: white;
+  color: #003366;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ===== MAIN WRAPPER ===== */
+.main-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ===== LEFT SIDE — AVAILABLE FLIGHTS ===== */
+.available-flights {
+  width: 55%;
+  background: #002147;
+  padding: 30px;
+  border-radius: 14px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.available-flights h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ===== FLIGHT LIST BOX (WHITE BOX REMOVED) ===== */
+.flight-list-box {
+  background: transparent;
+  border: none;
+  padding: 0;
+  min-height: 0;
+  box-shadow: none;
+}
+
+.loading-text {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+/* ===== RIGHT SIDE — PROMO BANNER ===== */
+.promo-banner {
+  width: 40%;
+  background: transparent;
+  padding: 0;
+  text-align: center;
+}
+
+.promo-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.promo-text h3 {
+  font-size: 22px;
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.promo-text p {
+  font-size: 16px;
+  color: #ffffff;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.promo-card {
+  width: 70%;
+  margin-top: 10px;
+}
